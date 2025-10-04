@@ -1,0 +1,3 @@
+# Short cuts
+
+ Ctrl + Alt + i = Open Chat
